@@ -1,2 +1,2 @@
-# LOMOS
-LOMOS is a Linux-Based Operating System, around gaming.
+# LONOS C Rewriten
+LONOS from ASM to C/C++.
